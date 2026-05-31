@@ -1,0 +1,10 @@
+backend/venv/
+backend/lms.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+frontend/node_modules/
+frontend/dist/
+*.pid
+__pycache__/
+*.pyc
+.env.local
